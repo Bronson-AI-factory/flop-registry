@@ -1,0 +1,10 @@
+{
+  "account": "5CFk73TKzriXzi1mJifwLD3P7MJ79ht9K8RkmpDDn6YpcduU",
+  "endpoint": "https://flop.inflop.xyz",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/4638",
+    "https://github.com/flop-labs/network/issues/3474",
+    "https://github.com/flop-labs/network/issues/3309"
+  ]
+}

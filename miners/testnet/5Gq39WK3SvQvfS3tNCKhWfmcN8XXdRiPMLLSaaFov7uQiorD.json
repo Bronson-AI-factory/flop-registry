@@ -1,0 +1,11 @@
+{
+  "account": "5Gq39WK3SvQvfS3tNCKhWfmcN8XXdRiPMLLSaaFov7uQiorD",
+  "endpoint": "https://miner1.launchpads.family",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/1793#issuecomment-7238591705",
+    "https://github.com/flop-labs/network/issues/1901#issuecomment-7238592346",
+    "https://github.com/flop-labs/network/issues/2919#issuecomment-8215029317",
+    "https://github.com/flop-labs/network/issues/2919#issuecomment-8215169802"
+  ]
+}

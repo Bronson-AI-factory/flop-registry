@@ -1,0 +1,9 @@
+{
+  "account": "5GxrC46HzEXYNB1XgC3gK1HfSHjBscZTnXCYf6fTR7xthJvN",
+  "endpoint": "https://miner7.luckyinno.com:8443",
+  "source": "scan",
+  "references": [
+    "https://miner7.luckyinno.com",
+    "https://github.com/Firstset/flop-registry/pull/220"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "account": "5FsUpWCKQsnCTgecbesW9TRZtg5V8JgnE4ojT1LeedFLFFe1",
+  "endpoint": "https://m10.flopminer.org:8443",
+  "source": "scan",
+  "references": [
+    "https://m10.flopminer.org"
+  ]
+}
